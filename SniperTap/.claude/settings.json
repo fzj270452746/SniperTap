@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project SniperTap.xcodeproj -scheme SniperTap -destination 'platform=iOS Simulator,name=iPhone 16' build)",
+      "Bash(xcodebuild -scheme SniperTap -destination 'platform=iOS Simulator,name=iPhone 16 Pro' build)",
+      "Read(//Users/hades/Desktop/Code/26/04/0409-2/SniperTap/**)",
+      "Bash(xcodebuild -project SniperTap.xcodeproj -scheme SniperTap -destination 'platform=iOS Simulator,name=iPhone 16' -quiet build)",
+      "Bash(xcodebuild -project /Users/hades/Desktop/Code/26/04/0409-2/SniperTap/SniperTap.xcodeproj -scheme SniperTap -destination 'platform=iOS Simulator,name=iPhone 16' build)"
+    ]
+  }
+}
